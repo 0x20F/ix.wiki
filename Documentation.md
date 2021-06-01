@@ -1,4 +1,3 @@
-# Documentation
 All available options for telling `ix` how to handle a specific file.
 > Note: Any `ix` configuration option can contain `ix` variables within itself as well as environment variables
 
