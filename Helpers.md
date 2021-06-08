@@ -1,0 +1,70 @@
+Whenever including variables within a file, there are some helper functions that can be used to manipulate or change the included variable.
+<br/>
+
+#### Parameters
+Ix variables can be used within the helper parameters as well as environment variables.
+<br/>
+Each helper can accept multiple parameters, and each parameter is separated by a `;`.
+<br/>
+All the helpers and their parameters are explained here:
+
+<br/>
+
+### `include`
+Include an entire file within the current one. If the file contains `ix` variables, they'll be parsed as well.
+
+<br/>
+
+### `hex`
+Take in an `rgb`/`rgba` value and convert it to a hex color. 
+
+**Parameters:**
+- `opacity`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
+
+**Example:**
+```bash
+# Normal rgb values
+${{ hex rgb(255, 255, 255) }}
+
+# Normal rgba values
+${{ hex rgba(255, 255, 255, 0.4) }}
+
+# Works from other ix variables as well (if defined)
+${{ hex colors.black }}
+
+# Custom opacity can be added to the color
+${{ hex colors.black; 0.5 }}
+```
+
+<br/>
+
+### `rgb`
+Take in a `hex` value and convert it to `rgb`/`rgba`.
+
+**Parameters:**
+- `opacity`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
+
+**Example:**
+```bash
+# Normal hex values
+${{ rgb #181b21 }}
+
+# Normal hex values with alpha channel
+${{ rgb #181b21ff }}
+
+# Works from ix variables as well (if defined)
+${{ rgb colors.black }}
+
+# Custom opacity can be added to the color
+${{ rgb colors.black; 0.4 }}
+```
+
+<br/>
+
+### `uppercase`
+Turn text to uppercase.
+
+<br/>
+
+### `lowercase`
+Turn text to lowercase.
