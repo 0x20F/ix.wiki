@@ -4,7 +4,7 @@ There are a few useful command-line arguments that can be used to customize how 
 
 <br/>
 
-### `-c`/`--config`
+### `-c` | `--config`
 Overwrite the default configuration file path. 
 <br/>
 Path must also contain the configuration file name.
@@ -13,14 +13,14 @@ The default filename is `ixrc` but this can be overwritten.
 
 <br/>
 
-### `-d`/`--directory`
+### `-d` | `--directory`
 Overwrite the default directory where `ix` will look for files to parse.
 <br/>
 The directory will be parsed recursively, all the way to the lowest depth.
 
 <br/>
 
-### `-f`/`--field`
+### `-f` | `--field`
 Get the value of a specific field from the configuration and return it directly to `stdout`.
 <br/>
 Helpers can be used in combination with the field right from the command-line.
