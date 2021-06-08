@@ -1,4 +1,6 @@
 ### Welcome to the ix wiki!
 
-#### Contents:
-- [Documentation](https://github.com/0x20F/ix/wiki/Documentation)
+#### Documentation:
+- [Command-line Arguments](https://github.com/0x20F/ix/wiki/Arguments)
+- [File Configuration](https://github.com/0x20F/ix/wiki/Documentation)
+- [Helpers](https://github.com/0x20F/ix/wiki/Helpers)
