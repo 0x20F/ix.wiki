@@ -4,7 +4,7 @@ Whenever including variables within a file, there are some helper functions that
 #### Parameters
 Ix variables can be used within the helper parameters as well as environment variables.
 <br/>
-Each helper can accept multiple parameters, and each parameter is separated by a `;`.
+Each helper can accept multiple parameters, and each parameter is separated by a `;` and is declared using the CSS format: `property-name: value;`. This means that if your parameter name was, say, `alpha`, you'd pass it on to the helper as `alpha: 0.5`.
 <br/>
 All the helpers and their parameters are explained here:
 
@@ -19,7 +19,7 @@ Include an entire file within the current one. If the file contains `ix` variabl
 Take in an `rgb`/`rgba` value and convert it to a hex color. 
 
 **Parameters:**
-- `opacity`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
+- `alpha`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
 
 **Example:**
 ```bash
@@ -33,7 +33,7 @@ ${{ hex rgba(255, 255, 255, 0.4) }}
 ${{ hex colors.black }}
 
 # Custom opacity can be added to the color
-${{ hex colors.black; 0.5 }}
+${{ hex colors.black; alpha: 0.5 }}
 ```
 
 <br/>
@@ -42,7 +42,7 @@ ${{ hex colors.black; 0.5 }}
 Take in a `hex` value and convert it to `rgb`/`rgba`.
 
 **Parameters:**
-- `opacity`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
+- `alpha`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
 
 **Example:**
 ```bash
@@ -56,7 +56,7 @@ ${{ rgb #181b21ff }}
 ${{ rgb colors.black }}
 
 # Custom opacity can be added to the color
-${{ rgb colors.black; 0.4 }}
+${{ rgb colors.black; alpha: 0.4 }}
 ```
 
 <br/>
