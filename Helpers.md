@@ -1,12 +1,18 @@
 Whenever including variables within a file, there are some helper functions that can be used to manipulate or change the included variable.
 <br/>
 
-#### Parameters
-Ix variables can be used within the helper parameters as well as environment variables.
+## Modifiers
+Each helper can accept modifiers, and each modifier can tweak the initial value in some way.
 <br/>
-Each helper can accept multiple parameters, and each parameter is separated by a `;` and is declared using the CSS format: `property-name: value;`. This means that if your parameter name was, say, `alpha`, you'd pass it on to the helper as `alpha: 0.5`.
+Each modifier is separated by a `;` and is declared using the CSS format: `property-name: value;`. 
 <br/>
-All the helpers and their parameters are explained here:
+This means that if your modifier name was, say, `alpha`, you'd pass it on to the helper as `alpha: 0.5`.
+<br/>
+<br/>
+All the helpers and their modifiers are explained here:
+<br/>
+> Note: ix variables can be used within the helper modifiers as well as environment variables.
+
 
 <br/>
 
