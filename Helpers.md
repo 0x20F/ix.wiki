@@ -31,7 +31,8 @@ ${{ include [config.value]/menu/script }}
 <br/>
 
 ### `hex`
-Take in an `rgb`/`rgba` value and convert it to a hex color. 
+Take in an `rgb`/`rgba` value and convert it to a hex color.
+> Note: The input value **must** be rgb/rgba, even though they can be converted to argb, argb in itself doesn't work as an input value.
 
 **Parameters:**
 - `alpha`: optional parameter to define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
