@@ -13,6 +13,15 @@ All the helpers and their parameters are explained here:
 ### `include`
 Include an entire file within the current one. If the file contains `ix` variables, they'll be parsed as well.
 
+**Example:**
+```bash
+${{ include $HOME/file.txt }}
+
+# Note that if you'd like to interpolate an ix
+# variable within a path, you'll have to escape it with `[`, `]`
+${{ include [config.value]/menu/script }}
+```
+
 <br/>
 
 ### `hex`
@@ -64,7 +73,19 @@ ${{ rgb colors.black; alpha: 0.4 }}
 ### `uppercase`
 Turn text to uppercase.
 
+**Example:**
+```bash
+# From ix variable
+${{ uppercase config.value }}
+```
+
 <br/>
 
 ### `lowercase`
 Turn text to lowercase.
+
+**Example:**
+```bash
+# From ix variable
+${{ lowercase config.value }}
+```
