@@ -36,7 +36,7 @@ Take in an `rgb`/`rgba` value and convert it to a hex color.
 
 **Parameters:**
 - `alpha`: define a custom alpha field for the color. Has to be a value from `0` to `1`, including the `0`. `.5` won't work for example, it has to be `0.5` and it'll equate to `50%`.
-- `argb`: tell the whether the color should be output in `#AARRGGBB` format. Default is `#RRGGBBAA`.
+- `argb`: tell the helper whether the color should be output in `#AARRGGBB` format. Default is `#RRGGBBAA`.
 
 **Example:**
 ```bash
